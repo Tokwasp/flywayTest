@@ -18,9 +18,6 @@ public class Members {
     @Column(length = 100)
     private String username;
 
-    @Column(length = 255)
-    private String address;
-
     protected Members() {
     }
 }
