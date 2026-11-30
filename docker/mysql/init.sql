@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS flyway_lab;
+GRANT ALL PRIVILEGES ON flyway_lab.* TO 'lab'@'%';
