@@ -16,7 +16,7 @@ public class Members {
     private Long id;
 
     @Column(length = 100)
-    private String name;
+    private String username;
 
     @Column(length = 255)
     private String address;
